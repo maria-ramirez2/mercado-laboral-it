@@ -1,0 +1,15 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Archivos de configuración con credenciales
+.env
+
+# Datos locales crudos o procesados de gran tamaño
+data/raw/
+data/processed/
+
+# Caché de Python
+__pycache__/
+*.pyc
